@@ -1,0 +1,30 @@
+{
+  "device": "cpu",
+  "params": 2001024,
+  "vocab_size": 1024,
+  "chars_per_token": 2.226,
+  "best_step": 3000,
+  "val_loss": 3.2464,
+  "test": {
+    "uniform guess": {
+      "loss": 6.9315,
+      "perplexity": 1024.0,
+      "bits_per_char": 4.492
+    },
+    "unigram": {
+      "loss": 5.6962,
+      "perplexity": 297.7,
+      "bits_per_char": 3.691
+    },
+    "bigram": {
+      "loss": 4.1195,
+      "perplexity": 61.5,
+      "bits_per_char": 2.67
+    },
+    "mini-gpt": {
+      "loss": 3.5893,
+      "perplexity": 36.2,
+      "bits_per_char": 2.326
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "seed": 1337,
+  "steps": 3000,
+  "eval_every": 250,
+  "batch_size": 24,
+  "lr": 0.001,
+  "warmup": 100,
+  "weight_decay": 0.1,
+  "model": {"vocab_size": 1024, "block_size": 128, "n_layer": 4, "n_head": 6, "n_embd": 192, "dropout": 0.2}
+}

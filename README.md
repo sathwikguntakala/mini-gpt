@@ -2,8 +2,6 @@
 
 A GPT-style language model built from scratch in PyTorch: the tokenizer, attention, training loop and text generation are all written by hand.
 
-**Made by me, Sathwik Guntakala.**
-
 ![Training loss falls steadily, and mini GPT beats the three baselines on held-out text](results/training.png)
 
 ## Results
@@ -83,6 +81,10 @@ python scripts/plot.py runs/cpu
 
 - Train longer: validation loss was still falling slowly at the last step.
 - Replace learned positions with rotary embeddings and compare them on the same test text.
+
+## Author
+
+Made by **Sathwik Guntakala**. [GitHub](https://github.com/sathwikguntakala) · [LinkedIn](https://www.linkedin.com/in/sathwik-guntakala-226213411) · [Portfolio](https://sathwik-guntakala.netlify.app/)
 
 ## Credits
 
